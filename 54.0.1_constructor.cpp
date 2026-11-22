@@ -29,6 +29,7 @@ public:
 
 };
 int main(){
+    // c1 non-parameterized constructor
     Car c1;  
     c1.model = "Mercedes 220d";
     c1.wheelCount = 4;
