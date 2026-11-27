@@ -1,0 +1,5 @@
+Dynamic Programming: 
+    it's an optimization technique that solves problem with 
+        -overlapping subproblems
+        -optimal substructure
+    by storing intermediate results to avoid redundant computations.

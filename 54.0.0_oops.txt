@@ -15,8 +15,12 @@ CONSTRUCTOR: special invoked automatically at time of "object creation". used fo
 TYPES OF CONSTRUCTOR
     1. non-parametrized constructor
     2. parametrized constructor
-    3. copy constructor
-CONSTRUCTOR OVERLOADING(polymorphism)
+    3. copy constructor: special constructor(default) used to copy properties of one object into other.
+CONSTRUCTOR OVERLOADING(polymorphism): one name many functioning
+
+THIS POINTER: 'this' is a special POINTER in c++ that points to the current object.
+this -> prop is same as *(this).prop
+
 
 
 

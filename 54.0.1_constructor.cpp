@@ -5,17 +5,20 @@ private:
     long engineNo;
 public:
     // non-parameterized constructor
+    
     Car(){
         cout<<"non-parametrized constructor called..."<<endl;       //creating constructor
         color = "notKnown";
     }
 
     // parametrized constructor
-    Car(string m, string c, int wc){
+    Car(string model, string color, int wheelCount){
         cout<<"parametrized constructor called..."<<endl;
-        model = m;
-        color = c;
-        wheelCount = wc;
+
+        // using this pointer(left side points to object)
+        this -> model = model;
+        this -> color = color;
+        this -> wheelCount = wheelCount;
     }
     string model;
     string color;
