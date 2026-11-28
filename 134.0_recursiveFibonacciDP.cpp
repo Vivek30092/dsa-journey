@@ -7,13 +7,12 @@ using namespace std;
 
 // fibonacci by recursion
 int fib(int n){
-    if(n == 0) return 0;
-    if(n == 1) return 1;
+    if(n<=1) return n;
 
     return fib(n-1) + fib(n-2);
 }
 
-// fibonacci by DP
+// fibonacci by DP - Memoization(recursion + storage)
 int fibDP(int n, vector<int> &f){
     if(n<=1) return n;
 
@@ -23,6 +22,8 @@ int fibDP(int n, vector<int> &f){
 
     return f[n] = fibDP(n-1, f) + fibDP(n-2 ,f);
 }
+
+// fibonacci by DP - Tabulation(loops + storage)
 
 int main(){
     int n = 7;
