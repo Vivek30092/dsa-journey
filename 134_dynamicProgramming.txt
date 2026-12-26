@@ -6,8 +6,8 @@ Dynamic Programming:
 
 
 Types of DP:
-    1. Memoization(apply DP through recursion)(top-down approach)
-    2. Tabulation(apply DP through iteration or loops)(bottom-up approach)
+    1. Memoization(apply DP through recursion), (top-down approach)
+    2. Tabulation(apply DP through iteration or loops), (bottom-up approach)
         - I) define the Data structure + meaning
         - II) initialize with smallest answer
         - III) solve: from small to big

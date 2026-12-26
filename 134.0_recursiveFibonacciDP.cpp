@@ -24,13 +24,26 @@ int fibDP(int n, vector<int> &f){
 }
 
 // fibonacci by DP - Tabulation(loops + storage)
+int fibTabDP(int n){
+    vector<int> dp(n+1);
+    dp[0] = 0;
+    dp[1] = 1;
+
+    for(int i = 2 ; i<= n; i++){
+        dp[i] = dp[i-1] + dp[i-2];
+    }
+
+    return dp[n];
+
+}
 
 int main(){
     int n = 7;
     vector<int> f(n+1,-1);      //f(size,inital value), also called DP
 
     // cout<<fib(n)<<endl;
-    cout<<fibDP(n, f)<<endl;
+    // cout<<fibDP(n, f)<<endl;
+    cout<<fibTabDP(n);
 
     return 0;
 }
